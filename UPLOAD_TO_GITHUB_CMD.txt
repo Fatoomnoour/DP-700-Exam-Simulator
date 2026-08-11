@@ -1,0 +1,32 @@
+DP-700 Exam Simulator — Upload with Windows CMD
+================================================
+
+1) Extract the ZIP file.
+2) Open the extracted DP-700-Exam-Simulator folder.
+3) Click the address bar, type cmd, then press Enter.
+4) Run these commands one by one:
+
+git init
+git add .
+git commit -m "Initial DP-700 Exam Simulator"
+git branch -M main
+git remote add origin https://github.com/Fatoomnoour/DP-700-Exam-Simulator.git
+git push -u origin main
+
+If CMD says: remote origin already exists
+run this instead:
+
+git remote set-url origin https://github.com/Fatoomnoour/DP-700-Exam-Simulator.git
+git push -u origin main
+
+Then on GitHub:
+Settings > Pages > Source: GitHub Actions
+
+Expected website URL:
+https://fatoomnoour.github.io/DP-700-Exam-Simulator/
+
+For future updates:
+
+git add .
+git commit -m "Update simulator"
+git push
