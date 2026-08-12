@@ -40,9 +40,3 @@ next-env.d.ts
 /.sites-runtime/
 /outputs/
 /work/
-<<<<<<< HEAD
-=======
-
-# ChatGPT Sites project binding (not needed in a personal GitHub repository)
-/.openai/
->>>>>>> bd7a5ccd488456aae821a0dbac2669ee66cc0e2f

@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # DP-700 Exam Simulator
 
 محاكي عربي شامل لامتحان Microsoft Fabric DP-700، يضم 279 سؤالًا وصور الأسئلة الكاملة والتصحيح من JSON وهاند المدرب وتتبع التقدم.
@@ -31,9 +30,6 @@ npm run dev
 ---
 
 ## Sites runtime notes
-=======
-# vinext-starter
->>>>>>> bd7a5ccd488456aae821a0dbac2669ee66cc0e2f
 
 A clean full-stack starter running on
 [vinext](https://github.com/cloudflare/vinext), with optional Cloudflare D1 and
